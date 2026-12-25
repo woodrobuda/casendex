@@ -1,0 +1,19 @@
+# Copyright 2026 Roy Woods. Local evaluation only; synthetic data only.
+services:
+  casendex:
+    build: .
+    restart: unless-stopped
+    read_only: true
+    security_opt:
+      - no-new-privileges:true
+    cap_drop:
+      - ALL
+    ports:
+      - "127.0.0.1:8081:8081"
+    volumes:
+      - casendex-data:/data
+    tmpfs:
+      - /tmp
+
+volumes:
+  casendex-data:

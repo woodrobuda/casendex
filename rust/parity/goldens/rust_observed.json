@@ -1,0 +1,182 @@
+{
+  "pathway_charges": "9000.00",
+  "pathway_item_qty": "1",
+  "inherited_los": 3,
+  "inherited_fixed": "2000.00",
+  "explicit_charges_kept": "9000.00",
+  "variable_actual": "0.30",
+  "variable_variance": "-999.70",
+  "fixed_actual": "250.00",
+  "charges_actual": "50.00",
+  "los": {
+    "expected": 3,
+    "actual": 4,
+    "variance": 1,
+    "basis": "discharge"
+  },
+  "reimbursement_actual": null,
+  "half_up": 8,
+  "fmt_negative": "-0.05",
+  "los_formula": 4,
+  "open_los": 4,
+  "http_health": 200,
+  "http_unauth": 401,
+  "http_created": 201,
+  "http_forbidden": 403,
+  "http_case_code": "HTTP-1",
+  "ui_login": 303,
+  "ui_status": 200,
+  "ui_escaped": true,
+  "ui_report": true,
+  "ui_variance_heading": true,
+  "ui_read_only": true,
+  "csrf_present": true,
+  "audit": [
+    {
+      "actor": "read-user",
+      "action": "read_variance",
+      "entity_type": "case",
+      "details": {}
+    },
+    {
+      "actor": "read-user",
+      "action": "read_variance",
+      "entity_type": "case",
+      "details": {}
+    },
+    {
+      "actor": "read-user",
+      "action": "read_variance",
+      "entity_type": "case",
+      "details": {}
+    },
+    {
+      "actor": "read-user",
+      "action": "list_cases",
+      "entity_type": "case",
+      "details": {
+        "results": 2
+      }
+    },
+    {
+      "actor": "read-user",
+      "action": "list_pathways",
+      "entity_type": "pathway",
+      "details": {
+        "results": 1
+      }
+    },
+    {
+      "actor": "write-user",
+      "action": "create_case",
+      "entity_type": "case",
+      "details": {
+        "pathway_id": null
+      }
+    },
+    {
+      "actor": "cli",
+      "action": "create_token",
+      "entity_type": "api_token",
+      "details": {
+        "actor": "read-user",
+        "role": "read"
+      }
+    },
+    {
+      "actor": "cli",
+      "action": "create_token",
+      "entity_type": "api_token",
+      "details": {
+        "actor": "write-user",
+        "role": "write"
+      }
+    },
+    {
+      "actor": "cm1",
+      "action": "read_variance",
+      "entity_type": "case",
+      "details": {}
+    },
+    {
+      "actor": "cm1",
+      "action": "discharge_case",
+      "entity_type": "case",
+      "details": {}
+    },
+    {
+      "actor": "cm1",
+      "action": "add_actual_item",
+      "entity_type": "case",
+      "details": {
+        "amount_cents": 5000,
+        "item_id": 5
+      }
+    },
+    {
+      "actor": "cm1",
+      "action": "add_actual_item",
+      "entity_type": "case",
+      "details": {
+        "amount_cents": 25000,
+        "item_id": 4
+      }
+    },
+    {
+      "actor": "cm1",
+      "action": "add_actual_item",
+      "entity_type": "case",
+      "details": {
+        "amount_cents": 10,
+        "item_id": 3
+      }
+    },
+    {
+      "actor": "cm1",
+      "action": "add_actual_item",
+      "entity_type": "case",
+      "details": {
+        "amount_cents": 10,
+        "item_id": 2
+      }
+    },
+    {
+      "actor": "cm1",
+      "action": "add_actual_item",
+      "entity_type": "case",
+      "details": {
+        "amount_cents": 10,
+        "item_id": 1
+      }
+    },
+    {
+      "actor": "cm1",
+      "action": "create_case",
+      "entity_type": "case",
+      "details": {
+        "pathway_id": 1
+      }
+    },
+    {
+      "actor": "seed",
+      "action": "read_pathway",
+      "entity_type": "pathway",
+      "details": {}
+    },
+    {
+      "actor": "seed",
+      "action": "create_pathway",
+      "entity_type": "pathway",
+      "details": {
+        "items": 1
+      }
+    }
+  ],
+  "edges": {
+    "bad_money": true,
+    "bad_date": true,
+    "duplicate_case": true,
+    "missing_case": true,
+    "bad_metric": true
+  }
+}
